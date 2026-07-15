@@ -2,7 +2,7 @@
 ![Profile Views](https://komarev.com/ghpvc/?username=satya5555&label=Profile%20views&color=0e75b6&style=flat)
 
 <!-- Typing SVG -->
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=F75289&center=true&vCenter=true&width=1000&lines=Hi%2C+I'm+Sai+Satya+Surampalli+👋;B.Tech+in+Computer+Science+%26+Engineering;Automation+Test+Engineer+%7C+Full-Stack+Developer;AI+%7C+ML+%7C+Networking+Enthusiast)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=F75289&center=true&vCenter=true&width=1000&lines=Hi%2C+I'm+Sai+Satya+Surampalli+👋;B.Tech+in+Computer+Science+%26+Engineering;AI+Developer+%7C+Full-Stack+Developer;AI+%7C+ML+%7C+Networking+Enthusiast)](https://git.io/typing-svg)
 
 ---
 
